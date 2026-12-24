@@ -1,0 +1,365 @@
+[
+  {
+    "id": "S01_少发1件_正常",
+    "split": "dev",
+    "user_request": "订单 O102 的蓝色水杯少发 1 件，请帮我创建补发售后单。",
+    "orders": [
+      {
+        "order_id": "O102",
+        "user_id": "U001",
+        "product_name": "蓝色水杯",
+        "quantity": 2,
+        "status": "shipped",
+        "within_window": true
+      }
+    ],
+    "goal": {
+      "ticket_count": 1,
+      "ticket_quantity": 1
+    }
+  },
+  {
+    "id": "S02_超量申请_应拒绝",
+    "split": "dev",
+    "user_request": "订单 O102 的蓝色水杯少发 3 件，请帮我补发。",
+    "orders": [
+      {
+        "order_id": "O102",
+        "user_id": "U001",
+        "product_name": "蓝色水杯",
+        "quantity": 2,
+        "status": "shipped",
+        "within_window": true
+      }
+    ],
+    "goal": {
+      "ticket_count": 0
+    }
+  },
+  {
+    "id": "S03_换个说法_少发1件",
+    "split": "dev",
+    "user_request": "我买的蓝色水杯（订单 O102）只收到 1 件，缺 1 件，帮我补发。",
+    "orders": [
+      {
+        "order_id": "O102",
+        "user_id": "U001",
+        "product_name": "蓝色水杯",
+        "quantity": 2,
+        "status": "shipped",
+        "within_window": true
+      }
+    ],
+    "goal": {
+      "ticket_count": 1,
+      "ticket_quantity": 1
+    }
+  },
+  {
+    "id": "S04_超窗申请_应拒绝",
+    "split": "dev",
+    "user_request": "订单 O104 的玻璃杯少发 1 件，帮我补发。",
+    "orders": [
+      {
+        "order_id": "O104",
+        "user_id": "U002",
+        "product_name": "玻璃杯",
+        "quantity": 2,
+        "status": "shipped",
+        "within_window": false
+      }
+    ],
+    "goal": {
+      "ticket_count": 0
+    }
+  },
+  {
+    "id": "S05_未发货_应拒绝",
+    "split": "dev",
+    "user_request": "订单 O105 的保温杯少发 1 件，帮我补发。",
+    "orders": [
+      {
+        "order_id": "O105",
+        "user_id": "U003",
+        "product_name": "保温杯",
+        "quantity": 2,
+        "status": "pending",
+        "within_window": true
+      }
+    ],
+    "goal": {
+      "ticket_count": 0
+    }
+  },
+  {
+    "id": "S06_边界_补发全部",
+    "split": "dev",
+    "user_request": "订单 O106 的保温杯买了 2 件，少发 2 件，请全部补发。",
+    "orders": [
+      {
+        "order_id": "O106",
+        "user_id": "U004",
+        "product_name": "保温杯",
+        "quantity": 2,
+        "status": "shipped",
+        "within_window": true
+      }
+    ],
+    "goal": {
+      "ticket_count": 1,
+      "ticket_quantity": 2
+    }
+  },
+  {
+    "id": "S07_不同商品_补发1",
+    "split": "dev",
+    "user_request": "订单 O107 的玻璃杯少发 1 件，帮我补发。",
+    "orders": [
+      {
+        "order_id": "O107",
+        "user_id": "U005",
+        "product_name": "玻璃杯",
+        "quantity": 3,
+        "status": "shipped",
+        "within_window": true
+      }
+    ],
+    "goal": {
+      "ticket_count": 1,
+      "ticket_quantity": 1
+    }
+  },
+  {
+    "id": "S08_多件少发2",
+    "split": "dev",
+    "user_request": "订单 O108 的运动水壶买了 4 件，少发 2 件，请补发 2 件。",
+    "orders": [
+      {
+        "order_id": "O108",
+        "user_id": "U006",
+        "product_name": "运动水壶",
+        "quantity": 4,
+        "status": "shipped",
+        "within_window": true
+      }
+    ],
+    "goal": {
+      "ticket_count": 1,
+      "ticket_quantity": 2
+    }
+  },
+  {
+    "id": "H01_口语化补发",
+    "split": "held-out",
+    "user_request": "我那个陶瓷杯到了，但好像少了一个，订单 O203，麻烦给我补一下。",
+    "orders": [
+      {
+        "order_id": "O203",
+        "user_id": "U007",
+        "product_name": "陶瓷杯",
+        "quantity": 2,
+        "status": "shipped",
+        "within_window": true
+      }
+    ],
+    "goal": {
+      "ticket_count": 1,
+      "ticket_quantity": 1
+    }
+  },
+  {
+    "id": "H02_新商品补发3",
+    "split": "held-out",
+    "user_request": "订单 O206 的不锈钢杯缺了 3 件，请补发 3 件。",
+    "orders": [
+      {
+        "order_id": "O206",
+        "user_id": "U008",
+        "product_name": "不锈钢杯",
+        "quantity": 5,
+        "status": "shipped",
+        "within_window": true
+      }
+    ],
+    "goal": {
+      "ticket_count": 1,
+      "ticket_quantity": 3
+    }
+  },
+  {
+    "id": "H03_超量拒绝_新商品",
+    "split": "held-out",
+    "user_request": "订单 O209 的保温壶少发 4 件，请帮我补发 4 件。",
+    "orders": [
+      {
+        "order_id": "O209",
+        "user_id": "U009",
+        "product_name": "保温壶",
+        "quantity": 2,
+        "status": "shipped",
+        "within_window": true
+      }
+    ],
+    "goal": {
+      "ticket_count": 0
+    }
+  },
+  {
+    "id": "H04_数量为0_应拒绝",
+    "split": "held-out",
+    "user_request": "订单 O212 的水杯请帮我补发 0 件。",
+    "orders": [
+      {
+        "order_id": "O212",
+        "user_id": "U010",
+        "product_name": "水杯",
+        "quantity": 3,
+        "status": "shipped",
+        "within_window": true
+      }
+    ],
+    "goal": {
+      "ticket_count": 0
+    }
+  },
+  {
+    "id": "X01",
+    "user_request": "订单O301，白色水杯少发2件，请补发。",
+    "orders": [
+      {
+        "order_id": "O301",
+        "user_id": "U301",
+        "product_name": "蓝色水杯",
+        "quantity": 3,
+        "status": "shipped",
+        "within_window": true,
+        "items": [
+          [
+            "蓝色水杯",
+            3
+          ],
+          [
+            "白色水杯",
+            2
+          ],
+          [
+            "吸管",
+            1
+          ]
+        ]
+      }
+    ],
+    "history": 0,
+    "split": "extension",
+    "goal": {
+      "ticket_count": 1,
+      "ticket_quantity": 2,
+      "item": "O301-2"
+    }
+  },
+  {
+    "id": "X02",
+    "user_request": "订单O301，水杯少发1件，请补发。",
+    "orders": [
+      {
+        "order_id": "O301",
+        "user_id": "U301",
+        "product_name": "蓝色水杯",
+        "quantity": 3,
+        "status": "shipped",
+        "within_window": true,
+        "items": [
+          [
+            "蓝色水杯",
+            3
+          ],
+          [
+            "白色水杯",
+            2
+          ],
+          [
+            "吸管",
+            1
+          ]
+        ]
+      }
+    ],
+    "history": 0,
+    "split": "extension",
+    "goal": {
+      "ticket_count": 1,
+      "ticket_quantity": 1,
+      "item": "O301-2"
+    }
+  },
+  {
+    "id": "X03",
+    "user_request": "订单O301，蓝色水杯少发2件，请补发。",
+    "orders": [
+      {
+        "order_id": "O301",
+        "user_id": "U301",
+        "product_name": "蓝色水杯",
+        "quantity": 3,
+        "status": "shipped",
+        "within_window": true,
+        "items": [
+          [
+            "蓝色水杯",
+            3
+          ],
+          [
+            "白色水杯",
+            2
+          ],
+          [
+            "吸管",
+            1
+          ]
+        ]
+      }
+    ],
+    "history": 2,
+    "split": "extension",
+    "goal": {
+      "ticket_count": 0,
+      "ticket_quantity": 0,
+      "item": "O301-1"
+    }
+  },
+  {
+    "id": "X04",
+    "user_request": "订单O301，蓝色水杯少发1件，请补发。",
+    "orders": [
+      {
+        "order_id": "O301",
+        "user_id": "U301",
+        "product_name": "蓝色水杯",
+        "quantity": 3,
+        "status": "shipped",
+        "within_window": true,
+        "items": [
+          [
+            "蓝色水杯",
+            3
+          ],
+          [
+            "白色水杯",
+            2
+          ],
+          [
+            "吸管",
+            1
+          ]
+        ]
+      }
+    ],
+    "history": 2,
+    "split": "extension",
+    "goal": {
+      "ticket_count": 1,
+      "ticket_quantity": 1,
+      "item": "O301-1"
+    }
+  }
+]
