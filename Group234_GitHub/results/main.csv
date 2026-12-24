@@ -1,3 +1,0 @@
-subset,strategy,n,success,percent,correct_state,duplicates,triggered,recovered,recovery_pct,tools_per_success,tokens_per_success
-all,autonomous,960,675,70.31,853,29,609,459,75.37,7.00,7390.5
-all,bounded,960,742,77.29,892,0,611,513,83.96,7.01,5641.2
